@@ -1,4 +1,7 @@
 # AnkiAICardCreationToolbox
+
+> ⚠️ **Deprecated** in favour of [AnkiAICardCreationToolbox](https://github.com/JohannesKnecht/AnkiAICardCreationToolbox).
+
 App to create Anki Cards using AI 
 
 ## Url
