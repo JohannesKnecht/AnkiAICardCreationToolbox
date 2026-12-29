@@ -1,5 +1,7 @@
 # AnkiAICardCreationToolbox
 
+[Flashcard Creation](https://github.com/JohannesKnecht/flashcard_creation) is the definitive guide for how to formulate flashcards. Read and follow it before creating, revising or reviewing recall cards. The project remains deprecated; this reference does not restart its development.
+
 > ⚠️ **Deprecated** in favour of [AnkiAICardCreationToolbox](https://github.com/JohannesKnecht/AnkiAICardCreationToolbox).
 
 App to create Anki Cards using AI 
